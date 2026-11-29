@@ -206,7 +206,7 @@ server.registerTool(
       "Look up who registered a domain, when, and when it expires. Give domains, website URLs, or email addresses (up to 5,000). For each registrable domain the actor asks the registry's own RDAP server (from the IANA list), or its port 43 WHOIS server where there is no RDAP, and returns one row: registered true or false, registrar, created_at, updated_at, expires_at, domain_age_days, days_until_expiry, status codes, nameservers, dnssec, and the registrant organization and country where the registry publishes them. Rows with no dates published, error rows, and input that is not a domain come back free with a row_status saying so. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per domain lookup.",
     annotations: {
       title: "Look up domain WHOIS and RDAP records",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
