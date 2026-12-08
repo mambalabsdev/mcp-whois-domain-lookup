@@ -1,6 +1,6 @@
 # WHOIS Domain Lookup MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-whois-domain-lookup/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-whois-domain-lookup)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-whois-domain-lookup/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-whois-domain-lookup) <a href="https://serverdex.io/server/com-mambabuilt-mcp-whois-domain-lookup?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Whois Domain Lookup: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-whois-domain-lookup)](https://www.npmjs.com/package/@mambalabsdev/mcp-whois-domain-lookup) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-whois-domain-lookup)](https://github.com/mambalabsdev/mcp-whois-domain-lookup/blob/main/LICENSE)
 
