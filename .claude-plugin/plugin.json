@@ -1,0 +1,47 @@
+{
+  "name": "mamba-whois-domain-lookup",
+  "displayName": "WHOIS Domain Lookup",
+  "version": "1.0.2",
+  "description": "MCP server for WHOIS Domain Lookup. Registrar, creation and expiry dates, domain age, status, nameservers, and DNSSEC per domain from each registry's RDAP or WHOIS server. No key. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/whois-domain-lookup",
+  "repository": "https://github.com/mambalabsdev/mcp-whois-domain-lookup",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "whois",
+    "rdap",
+    "domain-age",
+    "domain-expiry",
+    "apify"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/whois-domain-lookup",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-whois-domain-lookup/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-whois-domain-lookup": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-whois-domain-lookup@1.0.2"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
