@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs [Bulk WHOIS and RDAP Domain Age Lookup](https://apify.com/mambalabs/whois-domain-lookup) actor on Apify. Give it domains, website URLs, or email addresses. For each domain it returns one row: whether it is registered, the registrar, the creation, update, and expiry dates, the domain age and days until expiry, the status codes, the nameservers, DNSSEC, and the registrant organization and country where the registry publishes them.
 
+New on 2026-12-11: every row also carries `registrant_privacy`.
+
 ## What's Inside
 
 - [What it does](#what-it-does)
